@@ -1,3 +1,3 @@
 Here very soon there will be an explanation of what is going on, what I did wrong, and how you can fix it.
 
-To fix it you need a memory dump or RAM dump from VCU. If you do not already have a copy - fixing this error is not possible at the moment.
+To fix this, you need a memory or RAM dump from the VCU from **before you performed the scooter unlock** (before you flashed the `_modded` file to the scooter). If you have already deleted this file - it is not possible to fix this error at the moment. My deepest apologies, this was not an intended thing on my part. //encryptize
